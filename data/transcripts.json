@@ -1,0 +1,7 @@
+[{"name": "interview_A.mov", "reel": "A001", "words": [
+  {"w": "Um,", "start": 1.0, "end": 1.3}, {"w": "we", "start": 1.4, "end": 1.5}, {"w": "started", "start": 1.5, "end": 1.9}, {"w": "the", "start": 1.9, "end": 2.0}, {"w": "company", "start": 2.0, "end": 2.4}, {"w": "in", "start": 2.4, "end": 2.5}, {"w": "a", "start": 2.5, "end": 2.6}, {"w": "garage.", "start": 2.6, "end": 3.1},
+  {"w": "The", "start": 4.5, "end": 4.6}, {"w": "hardest", "start": 4.6, "end": 5.0}, {"w": "part", "start": 5.0, "end": 5.2}, {"w": "was", "start": 5.2, "end": 5.4}, {"w": "hiring", "start": 5.4, "end": 5.8}, {"w": "engineers.", "start": 5.8, "end": 6.4},
+  {"w": "Uh", "start": 8.0, "end": 8.3}, {"w": "our", "start": 9.4, "end": 9.6}, {"w": "customers", "start": 9.6, "end": 10.1}, {"w": "love", "start": 10.1, "end": 10.4}, {"w": "the", "start": 10.4, "end": 10.5}, {"w": "product.", "start": 10.5, "end": 11.0}]},
+ {"name": "broll_office.mov", "reel": "B004", "words": [
+  {"w": "Every", "start": 0.5, "end": 0.8}, {"w": "customer", "start": 0.8, "end": 1.3}, {"w": "call", "start": 1.3, "end": 1.5}, {"w": "teaches", "start": 1.5, "end": 1.9}, {"w": "us", "start": 1.9, "end": 2.0}, {"w": "something.", "start": 2.0, "end": 2.6},
+  {"w": "Lunch", "start": 4.0, "end": 4.3}, {"w": "is", "start": 4.3, "end": 4.4}, {"w": "at", "start": 4.4, "end": 4.5}, {"w": "noon.", "start": 4.5, "end": 4.9}]}]
